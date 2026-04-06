@@ -1,0 +1,7 @@
+{
+  "name": "rendez-vous-usagers",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Prise de rendez-vous en ligne — dépôt témoin de démonstration",
+  "scripts": { "test": "node --test \"tests/*.test.js\"" }
+}
